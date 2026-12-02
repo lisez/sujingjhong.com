@@ -1,4 +1,51 @@
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>sujingjhong.com</title><description>Minimalistic Hugo blogging theme</description><link>https://sujingjhong.com/</link><language>zh-TW</language><copyright>Copyright 2026, Su Jing-Jhong</copyright><lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate><generator>Hugo - gohugo.io</generator><docs>http://cyber.harvard.edu/rss/rss.html</docs><atom:link href="https://sujingjhong.com/atom.xml" rel="self" type="application/atom+xml"/><item><title>2026 個人帳號申請線上金流實測心得</title><link>https://sujingjhong.com/posts/2026-saas-payment-gateways/</link><description>&lt;p&gt;以下純屬個人帳號申請 SaaS 線上金流的實際經驗，不代表所有商家審核結果。&lt;/p&gt;
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>sujingjhong.com</title><description>Minimalistic Hugo blogging theme</description><link>https://sujingjhong.com/</link><language>zh-TW</language><copyright>Copyright 2026, Su Jing-Jhong</copyright><lastBuildDate>Thu, 19 Nov 2026 23:49:07 +0800</lastBuildDate><generator>Hugo - gohugo.io</generator><docs>http://cyber.harvard.edu/rss/rss.html</docs><atom:link href="https://sujingjhong.com/atom.xml" rel="self" type="application/atom+xml"/><item><title>用 AI Agent 寫程式，從公司專案到自己的 side project</title><link>https://sujingjhong.com/posts/ai-agent-development-with-codex/</link><description>&lt;p&gt;看到 Lauren Tan 分享用 AI Agent 開發的影片，就想到我過去半年做的事也滿類似的。&lt;/p&gt;
+&lt;p&gt;我的心法很簡單。AI 是模糊的，就用確定性的工具來穩住系統。基本招就是型別檢查、linter、formatter，再加上大量測試。&lt;/p&gt;
+&lt;h2 id="上半年在公司用-ai-agent-趕專案"&gt;上半年，在公司用 AI Agent 趕專案 &lt;a href="#%e4%b8%8a%e5%8d%8a%e5%b9%b4%e5%9c%a8%e5%85%ac%e5%8f%b8%e7%94%a8-ai-agent-%e8%b6%95%e5%b0%88%e6%a1%88" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;那時在前公司接到一個時程很短的專案。原本以為是 brownfield project，可以接著既有的程式碼做，結果變成 greenfield project，得從頭寫起。危機就是轉機，上半年剛好碰上 AI 寫程式的能力大爆發，GitHub 又大方送 token，我就試著用 AI Agent 開發。&lt;/p&gt;
+&lt;p&gt;當時很好奇，AI 到底讓我快了多少？剛好專案是從零開始，我就從 Git 抓自己每個月的程式碼行數，把結果放進當時在公司分享的簡報裡。&lt;/p&gt;
+&lt;p&gt;
+&lt;img
+src="https://sujingjhong.com/images/2026/ai-agent-monthly-code-output.webp"
+alt="前公司簡報中的每月程式碼行數，從 2025 年 11 月的 2.8k，到 2026 年 5 月的 54.4k、6 月的 50.3k。"
+loading="lazy"
+decoding="async"
+width="1280"
+height="720"
+class="full-width"
+/&gt;
+&lt;/p&gt;
+&lt;p&gt;一開始每月三千行左右，到了五月，已經接近五萬五千行。六月掉下來，是因為 GitHub 給的 token 縮水，只好省吃儉用。&lt;/p&gt;
+&lt;p&gt;算到當時，整個團隊加起來已經寫了二十幾萬行，測試覆蓋率有七成多。中間還碰過 ESLint 在 CI 上跑到壞掉，只好改用 oxlint，順手把 Prettier 也換成 oxfmt。還好有 AI，不然這個專案 QQ 的機率很高。&lt;/p&gt;
+&lt;h2 id="下半年換-codex-寫自己的-side-project"&gt;下半年，換 Codex 寫自己的 side project &lt;a href="#%e4%b8%8b%e5%8d%8a%e5%b9%b4%e6%8f%9b-codex-%e5%af%ab%e8%87%aa%e5%b7%b1%e7%9a%84-side-project" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;上半年算是在練習用 AI Agent 開發，下半年才真的看到產能大爆發。八月離職後，我開始認真寫手上的 side project，工具也換成了 ChatGPT Codex，用的方案從 20 美元一路升到 200 美元。&lt;/p&gt;
+&lt;p&gt;這次一樣是綠地專案，我也從 Git 抓了每個月的行數。這張圖把新增、刪除和淨增都列了出來。七、八月在做大重構，刪掉的比寫進去的還多。&lt;/p&gt;
+&lt;p&gt;
+&lt;img
+src="https://sujingjhong.com/images/2026/codex-side-project-code-output.webp"
+alt="Side project 的 Git 統計，七、八月重構時淨行數下降，九月淨增 13.46 萬行，十月淨增 36.07 萬行。"
+loading="lazy"
+decoding="async"
+width="1672"
+height="941"
+class="full-width"
+/&gt;
+&lt;/p&gt;
+&lt;p&gt;看新增的程式碼，九月寫了二十多萬行，十月將近五十萬行。光是十月這一個月，就寫了我過去半年、甚至一年的量。&lt;/p&gt;
+&lt;p&gt;本文整理自我在 Threads 分享的&lt;a href="https://www.threads.com/@ryssu0618/post/Df7Zy3iCsy1" target="_blank" &gt;公司專案開發紀錄&lt;/a&gt;
+和&lt;a href="https://www.threads.com/@ryssu0618/post/Df8tl6BiIC0" target="_blank" &gt;離職後的 side project 紀錄&lt;/a&gt;
+。&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/ai-agent-development-with-codex/</guid><pubDate>Thu, 19 Nov 2026 23:49:07 +0800</pubDate></item><item><title>出來混，終究要學 Infra 的</title><link>https://sujingjhong.com/posts/zeabur-paas-or-iaas/</link><description>&lt;p&gt;看到 Zeabur 在接連兩次資安爆破後，最終宣布將逐步停止營運，真的只能說 RIP&amp;hellip; 畢竟在三大雲和 Cloudflare 夾擊之下，外加駭客全天候無差別狙擊，做基礎運算平台真的太難了。這起事件也讓我重新思考 SaaS 服務的部署難題。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;PaaS vs. IaaS，到底該怎麼選？&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;之前決定服務部署位置時，我也糾結了許久。畢竟選擇 PaaS 真的很香，簡化設定、一鍵部署超省事。但說穿了，PaaS 本質上就是一種風險與信任的二度轉嫁。&lt;/p&gt;
+&lt;p&gt;省事的代價，就是把底層架構、部分資安防護交給第三方，還得把平台能不能活下去也算進來。況且哪天服務出事，還不是要自己 debug？在 PaaS 裡 debug 就像隔著一層厚重的 framework，綁手綁腳。更別提要是平台被打穿，甚至像 Zeabur 這樣宣布收攤，使用者被迫限期搬家，完全沒轍。&lt;/p&gt;
+&lt;p&gt;從供應鏈的角度來看，多數 PaaS 就像是幫你把底層算力分配好、調味好的「中盤商」、「二房東」。除非你硬派到直上裸金屬（Bare Metal），否則現代軟體服務只要部署上雲，就逃不掉信任轉嫁。&lt;/p&gt;
+&lt;p&gt;既然如此，與其把身家交給抗風險能力有限的中間商、出事時隔空抓藥，不如選擇 IaaS，找三大雲這種「產地直供」的源頭大廠，或直接向供應商租 VPS。少一層轉手與黑盒，直接面對底層雲端供應商，掌握好架構控制權。&lt;/p&gt;
+&lt;p&gt;當然，從 PaaS 走向 IaaS，在 Amazon 所說的「共同責任（Shared Responsibility）」下，自己必須扛起更多環境配置責任。換個角度想，這些 IaaS 供應商多半經過長年考驗，背後更有全球頂尖工程師守護。從機率上來講，我個人或專案倒閉的機率遠大於這些底層供應商，論資安，也是我自己這端比較容易被打穿。既然 IaaS 底層已經有最強的人扛著，不用擔心平台比我先垮，那我只要顧好自己這層，戮力資安防禦、盡可能減少攻擊面。&lt;/p&gt;
+&lt;p&gt;所以最後在 PaaS 與 IaaS 之間，我還是硬著頭皮選了三大雲。好在現在除了硬啃官方文件外，還有 AI 可以隨時問，直接產生步驟與設定檔，大幅降低了學習 IaaS 的門檻。一路摸索，也把服務跑起來了。&lt;/p&gt;
+&lt;p&gt;比起一時的便利性，長期的信任轉嫁才是最核心的課題。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/share/GCUQq3gyM" target="_blank" &gt;Threads 原文&lt;/a&gt;
+· &lt;a href="https://zeabur.com/zh-TW/blogs/zeabur-is-shutting-down" target="_blank" &gt;Zeabur 停止營運公告&lt;/a&gt;
+· &lt;a href="https://aws.amazon.com/tw/compliance/shared-responsibility-model/" target="_blank" &gt;AWS 共同責任模型&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/zeabur-paas-or-iaas/</guid><pubDate>Sat, 17 Oct 2026 16:25:00 +0800</pubDate></item><item><title>2026 個人帳號申請線上金流實測心得</title><link>https://sujingjhong.com/posts/2026-saas-payment-gateways/</link><description>&lt;p&gt;以下純屬個人帳號申請 SaaS 線上金流的實際經驗，不代表所有商家審核結果。&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;先說結論：直接申請綠界 ECPay。&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;交代一下背景：&lt;/p&gt;
 &lt;p&gt;目前已經有正式上線的 SaaS 服務，網站也提供完整的購買頁面、退款政策及使用者條款。
@@ -46,42 +93,219 @@
 &lt;li&gt;PChomePay 業務有來致歉，目前有將一些回饋給他們。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/DebRiqGn3rN" target="_blank" &gt;這篇心得的 Threads 原文&lt;/a&gt;
-&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/2026-saas-payment-gateways/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate></item><item><title>用 AI Agent 寫程式，從公司專案到自己的 side project</title><link>https://sujingjhong.com/posts/ai-agent-development-with-codex/</link><description>&lt;p&gt;看到 Lauren Tan 分享用 AI Agent 開發的影片，就想到我過去半年做的事也滿類似的。&lt;/p&gt;
-&lt;p&gt;我的心法很簡單。AI 是模糊的，就用確定性的工具來穩住系統。基本招就是型別檢查、linter、formatter，再加上大量測試。&lt;/p&gt;
-&lt;h2 id="上半年在公司用-ai-agent-趕專案"&gt;上半年，在公司用 AI Agent 趕專案 &lt;a href="#%e4%b8%8a%e5%8d%8a%e5%b9%b4%e5%9c%a8%e5%85%ac%e5%8f%b8%e7%94%a8-ai-agent-%e8%b6%95%e5%b0%88%e6%a1%88" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;那時在前公司接到一個時程很短的專案。原本以為是 brownfield project，可以接著既有的程式碼做，結果變成 greenfield project，得從頭寫起。危機就是轉機，上半年剛好碰上 AI 寫程式的能力大爆發，GitHub 又大方送 token，我就試著用 AI Agent 開發。&lt;/p&gt;
-&lt;p&gt;當時很好奇，AI 到底讓我快了多少？剛好專案是從零開始，我就從 Git 抓自己每個月的程式碼行數，把結果放進當時在公司分享的簡報裡。&lt;/p&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/2026-saas-payment-gateways/</guid><pubDate>Tue, 13 Oct 2026 15:29:18 +0800</pubDate></item><item><title>從 Typesafe Jev 看 AI 怎麼做選擇題</title><link>https://sujingjhong.com/posts/typesafe-jev-ai-decisions/</link><description>&lt;p&gt;今天拿到最近很夯的 Typesafe Jev 入場券。原本最好奇是：真的有那麼快嗎？&lt;/p&gt;
+&lt;p&gt;申請大概一天左右就過了，有興趣的人可以去試試。&lt;/p&gt;
+&lt;p&gt;初步看了一下文件，它有趣地方，是把 AI 使用方式收斂得很明確：「給選項，打分數」&lt;/p&gt;
+&lt;p&gt;目前形式大概像是：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Choice：這個情境屬於哪一類？&lt;/li&gt;
+&lt;li&gt;Score：這個問題的嚴重程度是多少？&lt;/li&gt;
+&lt;li&gt;Yes/No：這個條件是否成立？&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;看到這裡我的感覺是：這不就是把 AI 拉回很原型應用：分類器？&lt;/p&gt;
+&lt;p&gt;仔細想想，這方向滿合理。很多業務流程，就不是要用 AI 寫作文。通常就只是想要先判斷「這是什麼」，再決定「接下來要怎麼做」。&lt;/p&gt;
+&lt;p&gt;例如：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;這張客服單是哪一類？&lt;/li&gt;
+&lt;li&gt;這筆交易要不要人工審核？&lt;/li&gt;
+&lt;li&gt;這問題風險多高？低、中、高？&lt;/li&gt;
+&lt;li&gt;這需求要走哪個 workflow？&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;將情境收斂成選項，模型處理問題也會變得更明確。&lt;/p&gt;
+&lt;p&gt;某種程度上，是把：「請你想一個答案」&lt;/p&gt;
+&lt;p&gt;變成：「請從下列之中，選出最合理的。」&lt;/p&gt;
+&lt;p&gt;這件事看起來很理所當然，甚至有種：聽君一席話，如聽一席話。&lt;/p&gt;
+&lt;p&gt;但大多數企業需要的 AI，可能就不是聊天機器人，只是要一個可以整合進工作流裡的決策點。&lt;/p&gt;
+&lt;p&gt;所以實際導入後，困難地方應該不是在 prompt 怎麼下，而會是：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;怎麼把業務情境歸納成好的選項？&lt;/li&gt;
+&lt;li&gt;選項之間有沒有重疊？&lt;/li&gt;
+&lt;li&gt;有沒有漏掉未知情境？&lt;/li&gt;
+&lt;li&gt;信心度多少可以自動放行？&lt;/li&gt;
+&lt;li&gt;低於多少要回人類作業？&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;也就是回到如何設計 taxonomy 跟 threshold。模型只是作為代替人腦的驅動點。&lt;/p&gt;
+&lt;p&gt;這東西真的能做到快、便宜、穩定校準閾值，應用情境滿多的。&lt;/p&gt;
+&lt;p&gt;Threads 原文：&lt;a href="https://www.threads.com/@ryssu0618/post/DddUn6_H1vx" target="_blank" &gt;上篇&lt;/a&gt;
+・&lt;a href="https://www.threads.com/@ryssu0618/post/DddUn7dHxTV" target="_blank" &gt;續篇&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/typesafe-jev-ai-decisions/</guid><pubDate>Sat, 19 Sep 2026 14:03:00 +0800</pubDate></item><item><title>程式設計已死？總要有人收垃圾吧</title><link>https://sujingjhong.com/posts/is-programming-dead/</link><description>&lt;p&gt;AI 浪潮讓人更能體會歷史總是如此相似。&lt;/p&gt;
+&lt;p&gt;大約每十年就會喊一次：「程式設計已死。」COBOL（古老的語言）發明時，市場上就有人說以後人人有程式。現在會寫 COBOL 比日本壓縮機還稀少。&lt;/p&gt;
+&lt;p&gt;程式設計發展就是在小步漫移，累積後乍看下是典範轉移。AI 程式碼補全，不知道有沒有人用過 Tabnine？從 2019 我就在用了，那時候還只是 GPT-2。從那時到 Copilot、Cursor，再到現在的 GenAI。不是一朝一夕啪的一下就出來。&lt;/p&gt;
+&lt;p&gt;我的看法是，當喊出「xx 已死」時，只是代表著工具革新、舊時代技術紅利用罄。講白一點就是電腦出現，即將消失的打字機以及打字員。&lt;/p&gt;
+&lt;p&gt;懶惰，本來就是工程師美德。人類會發展工具，就是要來取代著繁瑣、重複性工作。在軟體工程師就是：打字。但人打字是有極限的，在 GenAI 之前，打字速度、效率，決定了開發速度上限。但在現在，不是比手速，比的是槓桿。&lt;/p&gt;
+&lt;p&gt;導致的代價就是產廢 code 速度太快了。舉例來說，從以前就是丟丟衛生紙、包垃圾袋，現在要一車一車倒，甚至乾脆焚化爐蓋在你家才能解決。&lt;/p&gt;
+&lt;p&gt;工具革新，入門門檻會降低，但程式設計師一直在那。總要有人收垃圾吧。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/DdVUHy2H_7p" target="_blank" &gt;Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/is-programming-dead/</guid><pubDate>Wed, 16 Sep 2026 11:25:00 +0800</pubDate></item><item><title>漫畫翻譯平台只是「中立工具」嗎？</title><link>https://sujingjhong.com/posts/manga-translation-platform-copyright/</link><description>&lt;p&gt;漫畫翻譯工具不是沒想過，國外也不少類似服務。
+仔細想想，裡面的法律問題其實不少。&lt;/p&gt;
+&lt;p&gt;第一個就是：使用者上傳的漫畫圖源從哪裡來？
+這裡就點到為止。&lt;/p&gt;
+&lt;p&gt;再來看整個使用流程：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;平台接收使用者上傳漫畫（可能涉及重製）&lt;/li&gt;
+&lt;li&gt;在伺服器儲存或暫存內容（可能涉及重製）&lt;/li&gt;
+&lt;li&gt;若使用第三方雲端 AI 處理，還需評估資料傳輸及平台利用等法律問題&lt;/li&gt;
+&lt;li&gt;OCR 萃取漫畫文字&lt;/li&gt;
+&lt;li&gt;AI 翻譯並產生翻譯版漫畫（可能涉及改作）&lt;/li&gt;
+&lt;li&gt;使用者下載翻譯後漫畫（可能涉及重製）&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;整個流程裡，平台可能不只是提供工具，而是實際參與了部分著作利用行為。&lt;/p&gt;
+&lt;p&gt;因此，這類服務真正要討論的，不只是避風港，而是平台是否已經超出「中立工具」的角色。&lt;/p&gt;
+&lt;p&gt;從這個角度看，站長面臨的不只是下架通知，而是權利人主張侵權責任的風險。&lt;/p&gt;
+&lt;p&gt;這類產品最大的挑戰，是如何證明自己只是工具，而不是著作利用者。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/DbVCY4lD9-j" target="_blank" &gt;Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/manga-translation-platform-copyright/</guid><pubDate>Tue, 28 Jul 2026 15:47:00 +0800</pubDate></item><item><title>從 GitHub Copilot 回歸 token 計價，看 AI 訂閱吃到飽的成本</title><link>https://sujingjhong.com/posts/ai-subscription-token-pricing/</link><description>&lt;p&gt;今天看到一篇文章，從 GitHub Copilot 回歸 token 計價，揭開 AI 產業殘酷的經濟學。&lt;/p&gt;
+&lt;p&gt;一言以蔽之，AI 不像傳統軟體有邊際效益遞減，而是越用越貴，吃到飽就是越賣越虧錢。&lt;/p&gt;
+&lt;p&gt;文章比喻現在的 AI 訂閱，就像 Uber 每月收 20 鎂讓你搭 100 次車，還自己吞下油錢。以微軟為例，之前收 10 鎂月費，用戶平均每月讓公司虧超過 20 鎂，甚至有的讓公司賠 80 鎂。&lt;/p&gt;
+&lt;p&gt;長期吃到飽，使用者對於 token 花費沒概念。以 Claude Code 為例，四月初官方稱每日成本約 6 鎂，90% 在 12 鎂以下。到現在，來到 13 鎂，90% 用戶在 30 鎂以下。&lt;/p&gt;
+&lt;p&gt;以 10 人團隊每人每天燒 30 鎂，一年工作日就要 75,600 美金（約台幣 240 萬）。照真實 token 消耗來算，AI 工具月費應該要落在 390-900 美金，台幣約 12,000-28,000。&lt;/p&gt;
+&lt;p&gt;以我自己為例，每日應該要用到一億 token 以上，即使有 cached token 計價，我也不太想計算到底要花多少錢（抖&lt;/p&gt;
+&lt;p&gt;當企業被迫面對真實成本，開始質疑投資報酬，可預期現在人均 AI 時代會慢慢落幕。&lt;/p&gt;
+&lt;p&gt;至於有人說架設地端模型，就和 maker 一樣，但不是人人都是 maker。&lt;/p&gt;
+&lt;p&gt;大家現在且用且珍惜（？&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/DX1zkc-j3rV" target="_blank" &gt;Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/ai-subscription-token-pricing/</guid><pubDate>Sat, 02 May 2026 23:07:00 +0800</pubDate></item><item><title>nvim-treesitter 封存後，我想到的三個問題</title><link>https://sujingjhong.com/posts/nvim-treesitter-archive/</link><description>&lt;p&gt;今天 nvim 更新至 0.12.0，發現 nvim-treesitter 設定有些問題。一如往常去 GitHub 看一下要怎麼調整設定，結果整個 repo 一週前封存起來。一頭霧水的我看了一下 Reddit，才知道發生大事。&lt;/p&gt;
+&lt;p&gt;簡單而言就是 nvim 0.12 整合 Tree-sitter，維護者在新版發布後，進版只支援 nvim 0.12 以後版本。於是就有人在 GitHub 提問，疑惑為何這個套件沒有走通常的軟體發布流程。意思就是要有 v1、v2、v3，用版號提示使用者是否有重大變更。&lt;/p&gt;
+&lt;p&gt;底下就有其他網友開噴，說這是一個瘋狂決定，沒有讓其他人有過渡期 blah。維護者說其實一直以來都有要求要使用 0.12 版，但一堆網友提問 0.11 版問題，他只好作出此決定。&lt;/p&gt;
+&lt;p&gt;網友繼續開噴說這樣決定只是造成其他人負擔，你應該做些不和其他人互動的工作。&lt;/p&gt;
+&lt;p&gt;維護者：ok&lt;/p&gt;
 &lt;p&gt;
 &lt;img
-src="https://sujingjhong.com/images/2026/ai-agent-monthly-code-output.webp"
-alt="前公司簡報中的每月程式碼行數，從 2025 年 11 月的 2.8k，到 2026 年 5 月的 54.4k、6 月的 50.3k。"
+src="https://sujingjhong.com/images/2026/nvim-treesitter-maintainer-reply.webp"
+alt="GitHub 討論截圖，維護者 clason 引用網友要他換個不用與人互動的工作的留言，回覆「OK.」。"
 loading="lazy"
 decoding="async"
-width="1280"
-height="720"
+width="1080"
+height="416"
 class="full-width"
 /&gt;
 &lt;/p&gt;
-&lt;p&gt;一開始每月三千行左右，到了五月，已經接近五萬五千行。六月掉下來，是因為 GitHub 給的 token 縮水，只好省吃儉用。&lt;/p&gt;
-&lt;p&gt;算到當時，整個團隊加起來已經寫了二十幾萬行，測試覆蓋率有七成多。中間還碰過 ESLint 在 CI 上跑到壞掉，只好改用 oxlint，順手把 Prettier 也換成 oxfmt。還好有 AI，不然這個專案 QQ 的機率很高。&lt;/p&gt;
-&lt;h2 id="下半年換-codex-寫自己的-side-project"&gt;下半年，換 Codex 寫自己的 side project &lt;a href="#%e4%b8%8b%e5%8d%8a%e5%b9%b4%e6%8f%9b-codex-%e5%af%ab%e8%87%aa%e5%b7%b1%e7%9a%84-side-project" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;上半年算是在練習用 AI Agent 開發，下半年才真的看到產能大爆發。八月離職後，我開始認真寫手上的 side project，工具也換成了 ChatGPT Codex，用的方案從 20 美元一路升到 200 美元。&lt;/p&gt;
-&lt;p&gt;這次一樣是綠地專案，我也從 Git 抓了每個月的行數。這張圖把新增、刪除和淨增都列了出來。七、八月在做大重構，刪掉的比寫進去的還多。&lt;/p&gt;
-&lt;p&gt;
-&lt;img
-src="https://sujingjhong.com/images/2026/codex-side-project-code-output.webp"
-alt="Side project 的 Git 統計，七、八月重構時淨行數下降，九月淨增 13.46 萬行，十月淨增 36.07 萬行。"
-loading="lazy"
-decoding="async"
-width="1672"
-height="941"
-class="full-width"
-/&gt;
+&lt;p&gt;同日封存程式碼，一個 13k 星星 repo 不再維護。不勝唏噓。&lt;/p&gt;
+&lt;p&gt;類似事件層出不窮，這事件引來三個問題：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;無償維護者的 burn out&lt;/li&gt;
+&lt;li&gt;breaking changes 要有過渡期嗎？&lt;/li&gt;
+&lt;li&gt;nvim 玩家現在怎辦？&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="1-無償維護者的燃盡"&gt;1. 無償維護者的燃盡 &lt;a href="#1-%e7%84%a1%e5%84%9f%e7%b6%ad%e8%ad%b7%e8%80%85%e7%9a%84%e7%87%83%e7%9b%a1" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;但有些人似乎忘了維護者也是無償提供，而追求完善與方便是天性。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;怎麼用？你要寫文件。&lt;/li&gt;
+&lt;li&gt;怎麼升版？你要有升級指南。&lt;/li&gt;
+&lt;li&gt;升版後怎麼壞了？你要有向下相容性。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;大多數人都是懷著感謝的心，感謝大大無私的分享。但就是會有些人一副老大哥在那邊指點江山，維護者當然會不爽。&lt;/p&gt;
+&lt;p&gt;他們似乎忘記 open source 有一句名言：&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;if you don&amp;rsquo;t like it, fork it.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;簡單講你看不爽你可以分叉直接改，就是不爽你來啊。&lt;/p&gt;
+&lt;p&gt;像是著名的 Gitea 就是 Gogs 來的，Gitea 成立商業公司後，又有人分叉成 Forgejo。程式碼就在那，請便。&lt;/p&gt;
+&lt;h2 id="2-breaking-changes-要有過渡期嗎"&gt;2. breaking changes 要有過渡期嗎？ &lt;a href="#2-breaking-changes-%e8%a6%81%e6%9c%89%e9%81%8e%e6%b8%a1%e6%9c%9f%e5%97%8e" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;像現在大家耳熟能詳的版號規則，大多不會跳脫語意化版號 semantic versioning 以及日期版號 calendar versioning。他的核心目的就是要開發者提示版本差異。&lt;/p&gt;
+&lt;p&gt;例如你可以期待 1.0.0 跳成 2.0.0 可能會有些往常功能變了，但你可能不會預期 1.1.0 變成 1.2.0 會有舊功能變革。&lt;/p&gt;
+&lt;p&gt;這次維護者會引起這風波，就是開發者大多習慣這種版號模式，以及通常也不會那麼快放棄舊版。維護者就是在 main/master 一直上 commit，然後第一時間放棄舊版支援，在沒有鎖定版本情況下，就炸裂了。&lt;/p&gt;
+&lt;p&gt;問題來啦，開源套件維護者有需要提供這種服務？&lt;/p&gt;
+&lt;p&gt;如果是我的話，態度好當然沒問題。但如果看著一群幾百個月寶寶，不看文件、瘋狂索求提問，當然老大不爽。&lt;/p&gt;
+&lt;p&gt;另外我都是滿懷著感激心情看遷移以及更新指南。沒有的話就是摸摸鼻子，直接看版本間程式碼 diff 看有沒有動到什麼，況且現在 AI 輔助下可能更方便。&lt;/p&gt;
+&lt;h2 id="3-nvim-玩家怎辦"&gt;3. nvim 玩家怎辦？ &lt;a href="#3-nvim-%e7%8e%a9%e5%ae%b6%e6%80%8e%e8%be%a6" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;這事件就像是 null-ls 翻版，現在就有繼承者 none-ls。馬上就有人寫出一個 tree-sitter-manager.nvim，真的是要感謝各位大大無私的貢獻，上廁所都有衛生紙。&lt;/p&gt;
+&lt;p&gt;我自己是本來就改成 main branch，稍微改一下設定繼續用，等有空再來換套件。&lt;/p&gt;
+&lt;h2 id="結語"&gt;結語 &lt;a href="#%e7%b5%90%e8%aa%9e" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;第一次在 Threads 打那麼多字，希望大家懷著感念的心，對待那些默默耕耘的人。&lt;/p&gt;
+&lt;p&gt;Threads 原文：&lt;a href="https://www.threads.com/@ryssu0618/post/DW9SMYcj4A8" target="_blank" &gt;事件經過&lt;/a&gt;
+・&lt;a href="https://www.threads.com/@ryssu0618/post/DW9SMYsDxIS" target="_blank" &gt;無償維護者的燃盡&lt;/a&gt;
+・&lt;a href="https://www.threads.com/@ryssu0618/post/DW9SMWdD7OW" target="_blank" &gt;breaking changes 要有過渡期嗎？&lt;/a&gt;
+・&lt;a href="https://www.threads.com/@ryssu0618/post/DW9SMXBD25x" target="_blank" &gt;nvim 玩家怎辦？&lt;/a&gt;
+・&lt;a href="https://www.threads.com/@ryssu0618/post/DW9SMWnj1Um" target="_blank" &gt;結語&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/nvim-treesitter-archive/</guid><pubDate>Sat, 11 Apr 2026 00:18:01 +0800</pubDate></item><item><title>倒閣之後，還是得回到憲法法庭</title><link>https://sujingjhong.com/posts/no-confidence-vote-and-the-constitutional-court/</link><description>&lt;p&gt;如果行政院長拒絕副署這次的《財政收支劃分法》修正案，立法院可以考慮倒閣。有趣的是，就算立委真的通過不信任案，最後站在立法院備詢的，會不會還是同一位院長？&lt;/p&gt;
+&lt;p&gt;不信任案一旦通過，行政院長必須在十天內提出辭職，也可以同時呈請總統解散立法院。接下來的人事任命權仍在總統手上。假設總統又任命同一個人，剛投下不信任票的立委，大概會覺得這是挑釁。總統也可以在不信任案通過後十天內，諮詢立法院長，再決定解散立法院。走到這一步，要重新面對選民的就是立委了。&lt;a href="https://www.president.gov.tw/Page/95" target="_blank" &gt;憲法增修條文第 2、3 條&lt;/a&gt;
 &lt;/p&gt;
-&lt;p&gt;看新增的程式碼，九月寫了二十多萬行，十月將近五十萬行。光是十月這一個月，就寫了我過去半年、甚至一年的量。&lt;/p&gt;
-&lt;p&gt;本文整理自我在 Threads 分享的&lt;a href="https://www.threads.com/@ryssu0618/post/Df7Zy3iCsy1" target="_blank" &gt;公司專案開發紀錄&lt;/a&gt;
-和&lt;a href="https://www.threads.com/@ryssu0618/post/Df8tl6BiIC0" target="_blank" &gt;離職後的 side project 紀錄&lt;/a&gt;
-。&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/ai-agent-development-with-codex/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate></item><item><title>如何選定新工作？</title><link>https://sujingjhong.com/posts/how-to-choice-a-new-job/</link><description>&lt;p&gt;最近另一半面試了很多，很幸運的，拿到一些 offer，開始煩惱下一分工作怎麼選，問我有什麼建議。&lt;/p&gt;
+&lt;h2 id="如果立委得重選"&gt;如果立委得重選 &lt;a href="#%e5%a6%82%e6%9e%9c%e7%ab%8b%e5%a7%94%e5%be%97%e9%87%8d%e9%81%b8" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;立法院一旦解散，六十天內就要改選。如果現在倒閣、解散立法院，可能明年初才選完立委，年底又要選縣市長。地方選舉本來有自己的議題，但要是候選人走到哪裡都被問「你支不支持倒閣」，這場中央的爭議會怎麼影響地方選情，就不好說了。&lt;a href="https://web.cec.gov.tw/central/article/61722" target="_blank" &gt;中選會公布的地方選舉日程&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;還有一個容易忽略的細節。會期中，檢調若要逮捕或拘禁立委，除非是現行犯，否則得先取得立法院許可。立法院解散後，到新任立委就職前，憲法把這段時間視同休會，這道許可程序也就不適用。如果碰巧有立委正在競選連任，而他涉及的案件在這段期間發展到逮捕或拘禁，對選情會有什麼衝擊，也是變數。&lt;a href="https://www.president.gov.tw/Page/95" target="_blank" &gt;憲法增修條文第 4 條&lt;/a&gt;
+&lt;/p&gt;
+&lt;h2 id="我比較想看到的是大法官提名"&gt;我比較想看到的是大法官提名 &lt;a href="#%e6%88%91%e6%af%94%e8%bc%83%e6%83%b3%e7%9c%8b%e5%88%b0%e7%9a%84%e6%98%af%e5%a4%a7%e6%b3%95%e5%ae%98%e6%8f%90%e5%90%8d" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;自從憲法法庭難以作成判決，行政、立法兩邊就像在玩一場懦夫遊戲，都在等對方先讓步。我對「不副署、不執行」一直有疑慮。今天的行政院長可以用拒絕副署來擋下自己有異議的法律案，明天換一個黨執政，下任院長一樣可以援引這個先例。這個行政權的潘朵拉盒子一旦打開，以後要怎麼收？&lt;/p&gt;
+&lt;p&gt;靠修憲來解，我也不樂觀。2022 年的十八歲公民權修憲案，同意票比不同意票多，仍然跨不過全體選舉人半數的門檻。可我眼前想問的，還是照現行憲法，行政院長到底能不能這樣做？選舉可以改變席次，這個問題卻會留給下一個院長。&lt;a href="https://web.cec.gov.tw/central/article/45939" target="_blank" &gt;中選會公布的修憲複決結果&lt;/a&gt;
+&lt;/p&gt;
+&lt;p&gt;所以，除了投票，我現在最希望看到的，是總統再提名大法官，立法院也能同意人選，讓憲法法庭恢復正常運作。朝野都可以說自己怎麼理解憲法，但雙方爭執行政權的界線時，總要有個地方能作出對兩邊都有拘束力的判斷。這本來就是大法官的工作。&lt;/p&gt;
+&lt;p&gt;不過我想，這些他們應該都想過了。所以，這大概還是篇廢文。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/DSPN_TBD33b" target="_blank" &gt;Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/no-confidence-vote-and-the-constitutional-court/</guid><pubDate>Sun, 14 Dec 2025 00:00:00 +0800</pubDate></item><item><title>有了 AI，我幹嘛還要學？</title><link>https://sujingjhong.com/posts/ai-and-the-american-dream/</link><description>&lt;p&gt;「嘿，我不會寫程式，可是我靠 AI 寫了個自己要用的小工具！」&lt;/p&gt;
+&lt;p&gt;這個「小工具」可以換成各式各樣的土炮工具。做出來能用，我能理解。讓我想不通的是，怎麼接下去就成了「有了 AI，幹嘛還要學寫程式」？&lt;/p&gt;
+&lt;p&gt;這句「幹嘛還要學」，聽起來有點耳熟。網路普及、Google 紅起來、大家開始用維基百科的時候，也有人這麼問過：「網路上就找得到資料，Google 查一查、維基看一看，不就好了？」&lt;/p&gt;
+&lt;p&gt;資訊越容易取得，我越容易讀到別人弄懂的東西。至於我自己懂了多少，那還得看我怎麼學。就像收到入學通知，離順利畢業還早得很啊。（當然，也有人唸到一半就休學，跑去車庫創業還成功了。就那幾位。）&lt;/p&gt;
+&lt;p&gt;不過，人生苦短，誰想一天到晚絞盡腦汁？要是我能偷個懶、耍個廢，回頭一看，想做的工具也有人幫我寫好了，何樂不為？&lt;/p&gt;
+&lt;p&gt;還是我想錯了？&lt;/p&gt;
+&lt;p&gt;每次聊 AI，總會聊到它帶來的知識、焦慮或希望。也許真正讓人心動的，是一個 AI 時代的美國夢。夢裡人人都能白手起家，靠 AI 走上致富的羅馬大道。&lt;/p&gt;
+&lt;p&gt;午夜夢迴時，人又在哪呢？&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/DPHTt21D0EA" target="_blank" &gt;Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/ai-and-the-american-dream/</guid><pubDate>Sun, 28 Sep 2025 00:00:00 +0800</pubDate></item><item><title>David Patterson 的 16 則人生建議：回看半世紀的工程師生涯</title><link>https://sujingjhong.com/posts/david-patterson-life-lessons/</link><description>&lt;p&gt;有天晚上，David Patterson 跟一位資深同事在矽谷開完會，順路送他回家。到了對方家門口，同事感嘆，如果能重來一次，他希望自己多花點時間陪家人。當時才剛到柏克萊任教的 Patterson 聽了，心想，希望以後的自己不用說這句話。&lt;/p&gt;
+&lt;p&gt;如果你念過計算機組織，應該對 Patterson 這個名字有點印象。他和團隊做過精簡指令集（RISC）處理器、磁碟陣列（RAID）和工作站叢集，也是 2017 年圖靈獎得主之一。這樣一個人回顧半世紀的職涯，寫下 16 則人生建議，排在第一位的就是那晚同事提到的事。&lt;/p&gt;
+&lt;h2 id="關於家人也關於一起工作的人"&gt;關於家人，也關於一起工作的人 &lt;a href="#%e9%97%9c%e6%96%bc%e5%ae%b6%e4%ba%ba%e4%b9%9f%e9%97%9c%e6%96%bc%e4%b8%80%e8%b5%b7%e5%b7%a5%e4%bd%9c%e7%9a%84%e4%ba%ba" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;家庭優先。&lt;/strong&gt; Patterson 去孩子的童軍團當志工，也去足球隊當助教。後來兒子到了青春期，抱怨爸爸老是不在。父子倆一件件數過去，兒子也只好承認，那些時候爸爸確實都在場。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;選擇讓自己幸福的生活。&lt;/strong&gt; 比較兩份工作，薪水很好比，每天能不能做喜歡的事、下班還有沒有力氣去踢球，也值得一起算進去。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;多年後，會想念的是一起做事的人。&lt;/strong&gt; 對 Patterson 來說，去柏克萊教書的一個好理由，就是能和一屆又一屆的學生共事。專案會結束，這段師生關係還可以走很久。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;把讚賞說出口。&lt;/strong&gt; 在大家面前說清楚「這個問題是誰解開的」，只花一句話，卻可能讓那位默默做事的夥伴記很久。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;找願意說真話的人聽聽看。&lt;/strong&gt; Patterson 寫論文，會趁草稿還能大改時，特地找可能跟他意見相左的人來讀。聽到批評先聽完，對方可能真的看到了自己漏掉的問題。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;成也指標，敗也指標。&lt;/strong&gt; 如果公司獎勵的是穩穩交出成果，工程師自然會挑最有把握升遷的案子。久而久之，那些風險高、卻值得一試的題目，還有誰會接？&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;害怕的時候，仍然可以開口。&lt;/strong&gt; 看到不公，即使知道發聲可能得罪人、影響下一筆研究經費，還是願意表態。這就是 Patterson 所說的勇氣。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;小心自認全場最聰明的人。&lt;/strong&gt; 當一個人覺得別人已經沒什麼能教他，最先消失的往往是他問同事意見的習慣。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="關於怎麼把事情做成"&gt;關於怎麼把事情做成 &lt;a href="#%e9%97%9c%e6%96%bc%e6%80%8e%e9%ba%bc%e6%8a%8a%e4%ba%8b%e6%83%85%e5%81%9a%e6%88%90" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;ol start="9"&gt;
+&lt;li&gt;&lt;strong&gt;替重要但不急的事留時間。&lt;/strong&gt; 會議有人約，信件有人催，獨自想清楚一個問題卻很少有期限。Patterson 知道自己清晨腦筋最清楚，就留兩個小時，把前一天還沒想通的點子寫下來。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;挑一個你真心想做的題目。&lt;/strong&gt; 研究一做就是好幾年。碰到瓶頸時，當初那個讓你興奮、也讓夥伴願意加入的問題，才值得大家回來再試一次。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;團隊一起承擔輸贏。&lt;/strong&gt; 挑夥伴時，可以問問對方，碰到自己不熟的問題時，他會怎麼找人合作。一群能互相補位的人，才有機會做成誰都無法獨力完成的事。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;以身作則。&lt;/strong&gt; 希望大家認真準備，下次開會就先把自己的功課做好。帶隊的人平常怎麼做，大家看得見。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;讓好奇心帶你大膽試一次。&lt;/strong&gt; 同事 Randy Katz 買了一顆小巧又便宜的硬碟，好奇這種硬碟還能拿來做什麼。順著這個問題想下去，就有了把多顆硬碟組成磁碟陣列的研究。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;文化會改變人的行為。&lt;/strong&gt; Patterson 聽過一位朋友說，他以前有個同事，在前公司開會動不動就吼，換到重視彼此尊重的團隊，開會也能好好講話。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;數數自己完成了幾個專案。&lt;/strong&gt; Patterson 給自己的規矩是，一次只做一個主要研究計畫。手上那件還需要他，就算有另一個很吸引人的邀請，他也會推掉。&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;遇到困難，找找還能做什麼。&lt;/strong&gt; 把一個計畫可能出錯的地方列出來，往往已經夠讓人打退堂鼓了。這時不妨問問自己，眼前還有哪個辦法值得試？&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;讀完再看第一條，覺得 Patterson 去當足球隊助教，跟他把清晨兩個小時留給研究，其實很像。孩子的球賽和腦中還沒成形的點子，都得有人先在行事曆上替它們留個位置。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/DBOsoSPBnLs" target="_blank" &gt;Threads 貼文&lt;/a&gt;
+· &lt;a href="https://cacm.acm.org/opinion/life-lessons-from-the-first-half-century-of-my-career/" target="_blank" &gt;David Patterson 的 ACM 原文〈Life Lessons from the First Half-Century of My Career〉&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/david-patterson-life-lessons/</guid><pubDate>Thu, 17 Oct 2024 00:00:00 +0800</pubDate></item><item><title>查戈斯群島主權將移交，.io 網域會消失嗎？</title><link>https://sujingjhong.com/posts/chagos-islands-io-domain/</link><description>&lt;p&gt;在軟體圈看到 &lt;code&gt;.io&lt;/code&gt; 結尾的網址，很容易想到程式裡的 I/O（輸入／輸出）。不少新創公司拿它當門牌，但在網域系統裡，這兩個字母代表查戈斯群島所在的英屬印度洋領地。&lt;/p&gt;
+&lt;p&gt;10 月 3 日，英國和模里西斯宣布達成政治協議。依雙方公布的條件，英國將承認模里西斯對整個查戈斯群島擁有主權，正式條約仍待敲定。消息一出，Hacker News 上就有人問，那些用 &lt;code&gt;.io&lt;/code&gt; 的網站怎麼辦？&lt;sup id="fnref:1"&gt;&lt;a href="#fn:1" class="footnote-ref" role="doc-noteref"&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;h2 id="為什麼群島的主權會影響網址"&gt;為什麼群島的主權會影響網址？ &lt;a href="#%e7%82%ba%e4%bb%80%e9%ba%bc%e7%be%a4%e5%b3%b6%e7%9a%84%e4%b8%bb%e6%ac%8a%e6%9c%83%e5%bd%b1%e9%9f%bf%e7%b6%b2%e5%9d%80" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;台灣有 &lt;code&gt;.tw&lt;/code&gt;，模里西斯有 &lt;code&gt;.mu&lt;/code&gt;，英屬印度洋領地則有 &lt;code&gt;.io&lt;/code&gt;。這類網址結尾叫作國家及地區代碼頂級網域（ccTLD）。IANA 通常依據 ISO 3166-1 標準裡的兩個字母代碼，判斷哪些國家或地區有資格使用對應的網域。英屬印度洋領地在這份名單上的代碼就是 &lt;code&gt;IO&lt;/code&gt;。&lt;sup id="fnref:2"&gt;&lt;a href="#fn:2" class="footnote-ref" role="doc-noteref"&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;那麼，將來可以由模里西斯接手管理 &lt;code&gt;.io&lt;/code&gt; 嗎？這得先看 &lt;code&gt;IO&lt;/code&gt; 的資格。只要 ISO 繼續把這個代碼分配給該領地，&lt;code&gt;.io&lt;/code&gt; 就有繼續使用的依據。反過來說，如果 ISO 將 &lt;code&gt;IO&lt;/code&gt; 除名，使 &lt;code&gt;.io&lt;/code&gt; 失去資格，即使有人願意接手營運，仍會進入退場程序。&lt;/p&gt;
+&lt;h2 id="如果-io-真的退場還有多少時間"&gt;如果 .io 真的退場，還有多少時間？ &lt;a href="#%e5%a6%82%e6%9e%9c-io-%e7%9c%9f%e7%9a%84%e9%80%80%e5%a0%b4%e9%82%84%e6%9c%89%e5%a4%9a%e5%b0%91%e6%99%82%e9%96%93" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;依 IANA 的規則，五年過渡期從 IANA 向網域管理者發出正式移除通知那天起算。管理者若有充分理由，可以申請延長，獲准後合計最長十年。對今天還在用 &lt;code&gt;.io&lt;/code&gt; 架站、收信的人來說，這次主權協議並沒有啟動這個倒數。&lt;sup id="fnref:3"&gt;&lt;a href="#fn:3" class="footnote-ref" role="doc-noteref"&gt;3&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;以前真的有網域退場。南斯拉夫的 &lt;code&gt;.yu&lt;/code&gt; 在 2010 年從 DNS 根區移除。當年的移轉紀錄提到，有些人早就換了網址，其他網站的帳號卻還綁著舊的 &lt;code&gt;.yu&lt;/code&gt; 信箱。一旦收不到密碼重設信，連登入別的服務都成了問題。&lt;sup id="fnref:4"&gt;&lt;a href="#fn:4" class="footnote-ref" role="doc-noteref"&gt;4&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;也有網域比國家活得久。蘇聯解體三十多年，&lt;code&gt;.su&lt;/code&gt; 仍在運作。這是現行退場規則制定前留下的歷史案例。至於 &lt;code&gt;.io&lt;/code&gt; 會走上哪條路，截至 10 月 3 日，值得留意的下一個消息，是 ISO 會怎麼處理 &lt;code&gt;IO&lt;/code&gt; 這兩個字母。&lt;sup id="fnref:5"&gt;&lt;a href="#fn:5" class="footnote-ref" role="doc-noteref"&gt;5&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/DAqpoFFhDrC" target="_blank" &gt;Threads 原文&lt;/a&gt;
+· &lt;a href="https://news.ycombinator.com/item?id=41729526" target="_blank" &gt;Hacker News 討論串&lt;/a&gt;
+&lt;/p&gt;
+&lt;div class="footnotes" role="doc-endnotes"&gt;
+&lt;hr&gt;
+&lt;ol&gt;
+&lt;li id="fn:1"&gt;
+&lt;p&gt;&lt;a href="https://www.gov.uk/government/news/joint-statement-between-uk-and-mauritius-3-october-2024" target="_blank" &gt;英國與模里西斯於 2024 年 10 月 3 日發表的聯合聲明&lt;/a&gt;
+&amp;#160;&lt;a href="#fnref:1" class="footnote-backref" role="doc-backlink"&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:2"&gt;
+&lt;p&gt;&lt;a href="https://www.iana.org/help/eligible-tlds" target="_blank" &gt;IANA 對頂級網域資格的說明&lt;/a&gt;
+&amp;#160;&lt;a href="#fnref:2" class="footnote-backref" role="doc-backlink"&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:3"&gt;
+&lt;p&gt;&lt;a href="https://www.iana.org/help/cctld-retirement" target="_blank" &gt;IANA 的 ccTLD 退場程序&lt;/a&gt;
+&amp;#160;&lt;a href="#fnref:3" class="footnote-backref" role="doc-backlink"&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:4"&gt;
+&lt;p&gt;&lt;a href="https://www.iana.org/reports/2010/yu-report-01apr2010.html" target="_blank" &gt;IANA 對南斯拉夫 .yu 網域移除過程的紀錄&lt;/a&gt;
+&amp;#160;&lt;a href="#fnref:4" class="footnote-backref" role="doc-backlink"&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li id="fn:5"&gt;
+&lt;p&gt;&lt;a href="https://www.iana.org/domains/root/db/su.html" target="_blank" &gt;IANA 的 .su 網域紀錄&lt;/a&gt;
+&amp;#160;&lt;a href="#fnref:5" class="footnote-backref" role="doc-backlink"&gt;&amp;#x21a9;&amp;#xfe0e;&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/chagos-islands-io-domain/</guid><pubDate>Thu, 03 Oct 2024 00:00:00 +0000</pubDate></item><item><title>如何選定新工作？</title><link>https://sujingjhong.com/posts/how-to-choice-a-new-job/</link><description>&lt;p&gt;最近另一半面試了很多，很幸運的，拿到一些 offer，開始煩惱下一分工作怎麼選，問我有什麼建議。&lt;/p&gt;
 &lt;p&gt;我覺得在選擇新工作就三個問題：&lt;/p&gt;
 &lt;h2 id="1-可不可以在工作中學習"&gt;1 可不可以在工作中學習？ &lt;a href="#1-%e5%8f%af%e4%b8%8d%e5%8f%af%e4%bb%a5%e5%9c%a8%e5%b7%a5%e4%bd%9c%e4%b8%ad%e5%ad%b8%e7%bf%92" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;以每日八小時工作時間來看，工作至少就占了每天的 1/3，如果可以在工作中學習，就可同步精進本職學能，何樂不為！這通常是工作本身賦有挑戰性、創意性高，解決工作上的問題就帶動本職學能提升，軟體工程師就是屬於此類型典型。&lt;/p&gt;
@@ -89,7 +313,20 @@ class="full-width"
 &lt;p&gt;但並不是任何工作都是賦有挑戰性、創意性，即使是軟體工程師，也是有許多例行公事或需要手工藝處理的作業，這時要思考的就是能不能改善工作流程，降低過程繁複的痛苦指數。&lt;/p&gt;
 &lt;p&gt;但也必須說，這會取決於工作環境可塑程度，如果同事普遍習慣照章辦事，改起來只會變罪人；以及多半涉及到生產力工具，如果公司資安或者設備老舊，也會窒礙難行。&lt;/p&gt;
 &lt;h2 id="3-下班後有沒有餘裕的時間"&gt;3 下班後有沒有餘裕的時間？ &lt;a href="#3-%e4%b8%8b%e7%8f%ad%e5%be%8c%e6%9c%89%e6%b2%92%e6%9c%89%e9%a4%98%e8%a3%95%e7%9a%84%e6%99%82%e9%96%93" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;如果 1,2 都不能滿足，工作上無法學習又無法改善工作流程，多半會陷入嚴重的 blue monday。這時候建議就是退而求其次，尋找一個下班後有餘裕的工作，可規劃自己人生目標，想做美容師就去學、想考照就去準備，再向前邁進。&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/how-to-choice-a-new-job/</guid><pubDate>Sat, 13 Jul 2024 13:15:15 +0800</pubDate></item><item><title>除錯日記#5 Debian</title><link>https://sujingjhong.com/posts/debugday-5/</link><description>&lt;p&gt;今天一整天都在除錯 debian&amp;hellip;&lt;/p&gt;
+&lt;p&gt;如果 1,2 都不能滿足，工作上無法學習又無法改善工作流程，多半會陷入嚴重的 blue monday。這時候建議就是退而求其次，尋找一個下班後有餘裕的工作，可規劃自己人生目標，想做美容師就去學、想考照就去準備，再向前邁進。&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/how-to-choice-a-new-job/</guid><pubDate>Sat, 13 Jul 2024 13:15:15 +0800</pubDate></item><item><title>會寫正規表達式的工程師，算是異數嗎？</title><link>https://sujingjhong.com/posts/regular-expression-dialects/</link><description>&lt;blockquote&gt;
+&lt;p&gt;你們有遇過好幾年經驗的工程師不會用正規表達式嗎？&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;看了底下的留言，又讀了最近幾串關於正規表達式（regex）的討論，我反倒有點好奇，常寫 regex 的人，難道算是異數？&lt;/p&gt;
+&lt;p&gt;我工作第一年就開始寫 regex，到現在還在用。原因很單純，公司做的就是文字處理。我那時還寫了一個混合處理器，把文字轉成類似抽象語法樹（AST）的結構，也買了本《精通正規表達式》，從頭到尾啃完。&lt;/p&gt;
+&lt;p&gt;換個工作環境就很好理解了。如果平常很少需要從一堆文字裡找出某種模式，做了好幾年工程師，也未必有什麼非學 regex 不可的時刻。&lt;/p&gt;
+&lt;h2 id="換個工具就得學當地的方言"&gt;換個工具，就得學當地的方言 &lt;a href="#%e6%8f%9b%e5%80%8b%e5%b7%a5%e5%85%b7%e5%b0%b1%e5%be%97%e5%ad%b8%e7%95%b6%e5%9c%b0%e7%9a%84%e6%96%b9%e8%a8%80" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;我一直覺得 regex 本身就是一門語言，而且方言還不少。像「重複幾次」、「這幾個字元任選一個」，都是學了就能帶著走的觀念。可是同樣要替一組比對結果取名字，Python 寫成 &lt;code&gt;(?P&amp;lt;name&amp;gt;...)&lt;/code&gt;，到了 JavaScript 就要寫成 &lt;code&gt;(?&amp;lt;name&amp;gt;...)&lt;/code&gt;。等到打開終端機想用 &lt;code&gt;grep&lt;/code&gt;，還得看自己用的是哪一種模式。&lt;/p&gt;
+&lt;p&gt;這點很像 SQL。每家資料庫都說自己會講，真的寫下去才知道，彼此大同&lt;code&gt;[小中大]&lt;/code&gt;異。&lt;/p&gt;
+&lt;h2 id="有模式的文字處理起來就是暢快"&gt;有模式的文字，處理起來就是暢快 &lt;a href="#%e6%9c%89%e6%a8%a1%e5%bc%8f%e7%9a%84%e6%96%87%e5%ad%97%e8%99%95%e7%90%86%e8%b5%b7%e4%be%86%e5%b0%b1%e6%98%af%e6%9a%a2%e5%bf%ab" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;我喜歡把一條 regex 想成一個字串集合。假設 log 裡的錯誤代碼有個規則，開頭是大寫的 &lt;code&gt;E&lt;/code&gt;，後面接三個數字，那麼 &lt;code&gt;E[0-9]{3}&lt;/code&gt; 就描述了從 &lt;code&gt;E000&lt;/code&gt; 到 &lt;code&gt;E999&lt;/code&gt; 這一整批代碼。寫這條規則的時候，我只需要想清楚，這些代碼有哪些地方相同，又有哪些地方容許變化。&lt;/p&gt;
+&lt;p&gt;不管是在 log 裡找錯誤代碼、在 CSV 的某個欄位裡比對編號，還是翻其他程式輸出的紀錄，只要文字有規律，又說得出想找的那一批字串長什麼樣子，用 regex 把它們挑出來，就是暢快。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/C9AlqZYyxbY" target="_blank" &gt;Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/regular-expression-dialects/</guid><pubDate>Fri, 05 Jul 2024 00:00:00 +0800</pubDate></item><item><title>除錯日記#5 Debian</title><link>https://sujingjhong.com/posts/debugday-5/</link><description>&lt;p&gt;今天一整天都在除錯 debian&amp;hellip;&lt;/p&gt;
 &lt;h2 id="macos-可以安裝-deb-檔案嘛"&gt;MacOS 可以安裝 &lt;code&gt;.deb&lt;/code&gt; 檔案嘛？ &lt;a href="#macos-%e5%8f%af%e4%bb%a5%e5%ae%89%e8%a3%9d-deb-%e6%aa%94%e6%a1%88%e5%98%9b" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://unix.stackexchange.com/a/542823" target="_blank" &gt;答案是不行&lt;/a&gt;
 。原本查到可以用 &lt;a href="https://www.macports.org/install.php" target="_blank" &gt;MacPorts&lt;/a&gt;
@@ -426,7 +663,64 @@ hljs.highlightElement(el);
 &lt;/li&gt;
 &lt;li&gt;&lt;a href="https://fastapi.tiangolo.com/tutorial/encoder/" target="_blank" &gt;https://fastapi.tiangolo.com/tutorial/encoder/&lt;/a&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/debugday-1/</guid><pubDate>Tue, 21 May 2024 01:33:00 +0000</pubDate></item><item><title>721原則讓你學以致用</title><link>https://sujingjhong.com/posts/721-principle-allows-you-to-apply-what-you-have-learned/</link><description>&lt;p&gt;各位學新東西時，會不會遇到一種狀況：看教學總是懂了，實際來直接不行？&lt;/p&gt;
+&lt;/ul&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/debugday-1/</guid><pubDate>Tue, 21 May 2024 01:33:00 +0000</pubDate></item><item><title>遇到 fatal: bad object HEAD，還好昨天有 git push</title><link>https://sujingjhong.com/posts/git-bad-object-head/</link><description>&lt;p&gt;今天打算接著做昨天沒做完的工作，一打開專案，Git 就跳出這行：&lt;/p&gt;
+&lt;pre&gt;&lt;code class="language-text"&gt;fatal: bad object HEAD
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;看到的瞬間，心都涼了。Git 讀不到 &lt;code&gt;HEAD&lt;/code&gt; 指向的那筆提交，昨天改的東西還在嗎？我照著 Stack Overflow 上幾個人的做法試了一輪，還是沒能修好這份本地儲存庫。&lt;a href="https://stackoverflow.com/questions/20264032/git-status-shows-fatal-bad-object-head" target="_blank" &gt;當時查到的討論&lt;/a&gt;
+&lt;/p&gt;
+&lt;h2 id="如果還有改動只在本機"&gt;如果還有改動只在本機 &lt;a href="#%e5%a6%82%e6%9e%9c%e9%82%84%e6%9c%89%e6%94%b9%e5%8b%95%e5%8f%aa%e5%9c%a8%e6%9c%ac%e6%a9%9f" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;我打算從遠端重新抓一份。這時最怕漏掉的，是那些改過、卻還沒推上去的檔案。碰到這種情況，我會分三步處理：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;先把原本的專案資料夾整份複製到別處，連同還沒加入 Git 的新檔案一起保留。&lt;/li&gt;
+&lt;li&gt;用 &lt;code&gt;git clone&lt;/code&gt; 把遠端儲存庫抓到新資料夾，進去後用 &lt;code&gt;git switch&lt;/code&gt; 切回原本的工作分支。&lt;/li&gt;
+&lt;li&gt;對照備份，把本機新增或修改的檔案複製回來，並確認原本刪掉的檔案也有刪掉。新儲存庫的 &lt;code&gt;.git&lt;/code&gt; 要保留，最後用 &lt;code&gt;git status&lt;/code&gt; 確認改動。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="還好昨天有推上去"&gt;還好昨天有推上去 &lt;a href="#%e9%82%84%e5%a5%bd%e6%98%a8%e5%a4%a9%e6%9c%89%e6%8e%a8%e4%b8%8a%e5%8e%bb" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;我平常在工作分支上做到一個段落，就算功能還沒寫完，也會先把進度存下來：&lt;/p&gt;
+&lt;pre&gt;&lt;code class="language-sh"&gt;git add -A
+git commit -m &amp;quot;wip&amp;quot;
+git push
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;昨天收工前，我也照例做了這三件事。那筆寫著 &lt;code&gt;wip&lt;/code&gt; 的提交已經在遠端，所以今天只用得著上面的第二步。重新 clone、切回工作分支，昨天做到一半的程式碼就在眼前，可以接著寫了。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/C6aaxgQBQmv" target="_blank" &gt;Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/git-bad-object-head/</guid><pubDate>Tue, 30 Apr 2024 00:00:00 +0800</pubDate></item><item><title>從 RFC 範本整理出來的四欄規格文件</title><link>https://sujingjhong.com/posts/rfc-spec-template/</link><description>&lt;p&gt;我習慣用 Obsidian 收集規格文件的範本。React 和 Haskell 社群用 RFC（Request for Comments）討論提案，這些範本都經過社群實際使用，很值得參考。我從中挑出自己寫規格時最常用的部分，整理成四個欄位。&lt;/p&gt;
+&lt;h2 id="規格文件裡我會寫些什麼"&gt;規格文件裡，我會寫些什麼？ &lt;a href="#%e8%a6%8f%e6%a0%bc%e6%96%87%e4%bb%b6%e8%a3%a1%e6%88%91%e6%9c%83%e5%af%ab%e4%ba%9b%e4%bb%80%e9%ba%bc" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;目的&lt;/strong&gt;回答「為什麼要做這件事？」我通常會寫下使用者遇到的情境，以及想解決的問題。有時候，一則簡短的使用者故事就夠了。等到大家開始討論設計，還可以回頭看一眼，確認手上的方案有沒有解決當初的問題。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;目標&lt;/strong&gt;寫的是希望達成的結果，以及做這件事要守住的限制。我把每一項都當成檢核點。挑方案時可以拿來篩選，做完也可以逐項確認。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;實作事項&lt;/strong&gt;記下討論後決定怎麼做。我會把工作拆到能動手的程度。以開發 API 為例，這一欄可以寫它接受哪些輸入、該回傳什麼資料，以及打算用哪個套件實作。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;注意事項&lt;/strong&gt;是我的備忘錄。開發途中想到一個要再確認的細節，或有件小事怕自己忘記，就先記在這裡。&lt;/p&gt;
+&lt;h2 id="如果今天要美化房間"&gt;如果今天要美化房間 &lt;a href="#%e5%a6%82%e6%9e%9c%e4%bb%8a%e5%a4%a9%e8%a6%81%e7%be%8e%e5%8c%96%e6%88%bf%e9%96%93" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;拿房間裡的一幅拼圖當例子，同一份規格可以寫得很短。&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;欄位&lt;/th&gt;
+&lt;th&gt;我會寫的內容&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;目的&lt;/td&gt;
+&lt;td&gt;想讓房間更好看。&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;目標&lt;/td&gt;
+&lt;td&gt;用現有的裝飾品，而且不能弄壞牆壁。&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;實作事項&lt;/td&gt;
+&lt;td&gt;把拼圖裝框，再用黏土固定在牆上。&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;注意事項&lt;/td&gt;
+&lt;td&gt;黏土撐得住裝框後的重量嗎？如果掛在床頭，坐起來會不會撞到頭？&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;哪天發現黏土撐不住拼圖，我就回頭改固定方式。房間要變好看、牆壁要保持完好，這兩件事依然寫得很清楚。&lt;/p&gt;
+&lt;p&gt;規格文件還是寫得精煉一點好。自己常回頭看，別人才會看。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/C51Ka40R-Vz" target="_blank" &gt;Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/rfc-spec-template/</guid><pubDate>Tue, 16 Apr 2024 00:00:00 +0800</pubDate></item><item><title>721原則讓你學以致用</title><link>https://sujingjhong.com/posts/721-principle-allows-you-to-apply-what-you-have-learned/</link><description>&lt;p&gt;各位學新東西時，會不會遇到一種狀況：看教學總是懂了，實際來直接不行？&lt;/p&gt;
 &lt;p&gt;此時就可用 「721 原則」規劃學習模型：&lt;/p&gt;
 &lt;p&gt;10% 課程學，20% 問同學，70% 做中學。&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.hbrtaiwan.com/article/22717/help-your-employees-develop-the-skills-they-really-need" target="_blank" &gt;這是從哈佛商業評論雜誌中看到的&lt;/a&gt;
@@ -436,7 +730,17 @@ hljs.highlightElement(el);
 &lt;p&gt;最後 70% 也是最重要的「做中學」，要在實際環境學習，工作上就是直接下去寫、實際做，要記得定期和其他人分享，分享自己的實踐經驗，同時也可以強化自己教學能力，一舉兩得。&lt;/p&gt;
 &lt;p&gt;我自己是在學寫程式時，無意間遵從這方式。&lt;/p&gt;
 &lt;p&gt;剛開始學 JavaScript 時，只稍微看了一下文件，了解語法怎麼寫（正式學習），接著就直接來寫專案（做中學）。有問題就問 Google，Stackoverflow（社交學習）。就一路到現在了。&lt;/p&gt;
-&lt;p&gt;如果學習卡關了，可以試著嘗試看看，說不定有用。&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/721-principle-allows-you-to-apply-what-you-have-learned/</guid><pubDate>Sun, 14 Jan 2024 22:17:56 +0000</pubDate></item><item><title>後資深工程師的四種職涯角色</title><link>https://sujingjhong.com/posts/four-types-of-post-senior-engineer/</link><description>&lt;h2 id="資深工程師的下一步"&gt;資深工程師的下一步 &lt;a href="#%e8%b3%87%e6%b7%b1%e5%b7%a5%e7%a8%8b%e5%b8%ab%e7%9a%84%e4%b8%8b%e4%b8%80%e6%ad%a5" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;如果學習卡關了，可以試著嘗試看看，說不定有用。&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/721-principle-allows-you-to-apply-what-you-have-learned/</guid><pubDate>Sun, 14 Jan 2024 22:17:56 +0000</pubDate></item><item><title>你知道六個月以上的嬰兒在法律上有定義嗎？</title><link>https://sujingjhong.com/posts/what-is-an-older-infant/</link><description>&lt;p&gt;逾六個月至十二個月的嬰兒，在這項辦法中稱為「較大嬰兒」。&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040117#art_2" target="_blank" &gt;《嬰兒與較大嬰兒配方食品廣告及促銷管理辦法》第 2 條&lt;/a&gt;
+&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;本辦法所稱嬰兒與較大嬰兒配方食品，其範圍及定義如下：&lt;/p&gt;
+&lt;p&gt;一、嬰兒配方食品：指特製之母乳替代品，於採用適當之輔助食品前，單獨食用即可滿足出生至六個月內嬰兒之營養需求。&lt;/p&gt;
+&lt;p&gt;二、較大嬰兒配方輔助食品：指供逾六個月至十二個月之較大嬰兒，於斷奶過程中，配合嬰兒副食品所使用之配方食品，但不適用於六個月以下嬰兒單獨使用。&lt;/p&gt;
+&lt;p&gt;三、特殊醫療用途嬰兒配方食品：指特製之母乳或嬰兒配方食品之替代品，單獨食用即可滿足出生數月內患有失調、疾病或醫療狀況之嬰兒之特殊營養需求，直到較大時再採用適當之輔助食品。&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/CzESragBW3W" target="_blank" &gt;Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/what-is-an-older-infant/</guid><pubDate>Tue, 31 Oct 2023 00:00:00 +0800</pubDate></item><item><title>後資深工程師的四種職涯角色</title><link>https://sujingjhong.com/posts/four-types-of-post-senior-engineer/</link><description>&lt;h2 id="資深工程師的下一步"&gt;資深工程師的下一步 &lt;a href="#%e8%b3%87%e6%b7%b1%e5%b7%a5%e7%a8%8b%e5%b8%ab%e7%9a%84%e4%b8%8b%e4%b8%80%e6%ad%a5" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;當晉級到資深工程師後，後面的職涯就開始模糊了，你是否也有一樣的感受呢？&lt;/p&gt;
 &lt;p&gt;軟體工程師約莫 5-8 年後會晉級到職涯中的「資深工程師」（Senior Software Engineer）階段，不過現階段技術更迭以及累積速度加速下，可能會更加快速。在下一階段職涯中，大多數公司都是用「主任工程師」（Staff Engineer）這職稱描述。&lt;/p&gt;
 &lt;p&gt;這抽象的職稱也導致了一些問題：我需要具備什麼能力才能晉升到主任工程師？僅具有技術能力就可以了嘛？其他具有這職位的人是怎麼達到的呢？在職涯中，你的上級或者主管，應該要扮演什麼角色協助你呢？&lt;/p&gt;
