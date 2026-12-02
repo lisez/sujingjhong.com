@@ -1,4 +1,87 @@
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>sujingjhong.com</title><description>Minimalistic Hugo blogging theme</description><link>https://sujingjhong.com/</link><language>zh-TW</language><copyright>Copyright 2026, Su Jing-Jhong</copyright><lastBuildDate>Thu, 29 Aug 2024 22:55:35 +0800</lastBuildDate><generator>Hugo - gohugo.io</generator><docs>http://cyber.harvard.edu/rss/rss.html</docs><atom:link href="https://sujingjhong.com/atom.xml" rel="self" type="application/atom+xml"/><item><title>如何選定新工作？</title><link>https://sujingjhong.com/posts/how-to-choice-a-new-job/</link><description>&lt;p&gt;最近另一半面試了很多，很幸運的，拿到一些 offer，開始煩惱下一分工作怎麼選，問我有什麼建議。&lt;/p&gt;
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>sujingjhong.com</title><description>Minimalistic Hugo blogging theme</description><link>https://sujingjhong.com/</link><language>zh-TW</language><copyright>Copyright 2026, Su Jing-Jhong</copyright><lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate><generator>Hugo - gohugo.io</generator><docs>http://cyber.harvard.edu/rss/rss.html</docs><atom:link href="https://sujingjhong.com/atom.xml" rel="self" type="application/atom+xml"/><item><title>2026 個人帳號申請線上金流實測心得</title><link>https://sujingjhong.com/posts/2026-saas-payment-gateways/</link><description>&lt;p&gt;以下純屬個人帳號申請 SaaS 線上金流的實際經驗，不代表所有商家審核結果。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;先說結論：直接申請綠界 ECPay。&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;交代一下背景：&lt;/p&gt;
+&lt;p&gt;目前已經有正式上線的 SaaS 服務，網站也提供完整的購買頁面、退款政策及使用者條款。
+商品性質屬於線上 SaaS，也就是金流業者認定的「遞延性商品」。&lt;/p&gt;
+&lt;p&gt;這次使用個人帳號申請各家線上金流，分享一下實際經驗。&lt;/p&gt;
+&lt;h2 id="1-綠界-ecpay"&gt;1. 綠界 ECPay &lt;a href="#1-%e7%b6%a0%e7%95%8c-ecpay" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;2~3 個工作天完成審核。不囉嗦，直接照牌價提供服務。&lt;/li&gt;
+&lt;li&gt;還能透過 ECPay Skill，讓 AI 直接協助串接測試環境。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="2-藍新金流"&gt;2. 藍新金流 &lt;a href="#2-%e8%97%8d%e6%96%b0%e9%87%91%e6%b5%81" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;同樣 2~3 個工作天完成審核，但額度低到令人傻眼 🙄&lt;/li&gt;
+&lt;li&gt;申請時須拍攝門牌照片，綠界早就改成提供第二證件了。&lt;/li&gt;
+&lt;li&gt;審核後，都 2026 年了還得自己一個一個點選啟用各項服務？&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="3-shopline-payments"&gt;3. SHOPLINE Payments &lt;a href="#3-shopline-payments" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;介面是這幾家裡面最好看的。&lt;/li&gt;
+&lt;li&gt;一樣 2~3 工作天收到審核未通過的結果。必須接受遞延性最長 180 天的條件，或改用企業帳號申請。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="4-pchomepay"&gt;4. PChomePay &lt;a href="#4-pchomepay" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;等了 ~7 個工作天，最後收到審核未通過的通知，就是傾向要使用企業帳號。&lt;/li&gt;
+&lt;li&gt;網站申請流程不直覺。
+身分認證和商家設定，沒有流程引導。
+填完身分認證後，還在想：「奇怪，怎麼沒有商家設定？」
+最後是在介面上亂點，才找到入口。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="5-payuni"&gt;5. PAYUNi &lt;a href="#5-payuni" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;不用申請了。中秋節申請到現在，完全沒有下文。🙂&lt;/p&gt;
+&lt;h2 id="6-line-pay"&gt;6. LINE Pay &lt;a href="#6-line-pay" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;官方申請條件直接寫明不接受這類個人帳號申請。
+連試都不用試，跳過。&lt;/p&gt;
+&lt;h2 id="最後兩個心得"&gt;最後兩個心得 &lt;a href="#%e6%9c%80%e5%be%8c%e5%85%a9%e5%80%8b%e5%bf%83%e5%be%97" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;h3 id="1-能成立公司或商號就先成立吧"&gt;1. 能成立公司或商號，就先成立吧。 &lt;a href="#1-%e8%83%bd%e6%88%90%e7%ab%8b%e5%85%ac%e5%8f%b8%e6%88%96%e5%95%86%e8%99%9f%e5%b0%b1%e5%85%88%e6%88%90%e7%ab%8b%e5%90%a7" class="hash g"&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;如果打算長期經營 SaaS，與其花時間研究個人帳號能不能過審，不如考慮直接設立公司或商號。&lt;/p&gt;
+&lt;h3 id="2-不太懂其他金流業者的競爭策略"&gt;2. 不太懂其他金流業者的競爭策略？ &lt;a href="#2-%e4%b8%8d%e5%a4%aa%e6%87%82%e5%85%b6%e4%bb%96%e9%87%91%e6%b5%81%e6%a5%ad%e8%80%85%e7%9a%84%e7%ab%b6%e7%88%ad%e7%ad%96%e7%95%a5" class="hash g"&gt;#&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;審核速度不一定比較快、風控門檻更高、申請體驗也沒有比較好。
+反觀市佔第一的，流程簡單、審核快速、收費透明，連 AI 串接工具都有。
+在這種情況下，其他業者要怎麼跟大哥競爭？&lt;/p&gt;
+&lt;h2 id="後續"&gt;後續 &lt;a href="#%e5%be%8c%e7%ba%8c" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;PAYUNi 直到 12/2，仍在審核中。&lt;/li&gt;
+&lt;li&gt;PChomePay 業務有來致歉，目前有將一些回饋給他們。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://www.threads.com/@ryssu0618/post/DebRiqGn3rN" target="_blank" &gt;這篇心得的 Threads 原文&lt;/a&gt;
+&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/2026-saas-payment-gateways/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate></item><item><title>用 AI Agent 寫程式，從公司專案到自己的 side project</title><link>https://sujingjhong.com/posts/ai-agent-development-with-codex/</link><description>&lt;p&gt;看到 Lauren Tan 分享用 AI Agent 開發的影片，就想到我過去半年做的事也滿類似的。&lt;/p&gt;
+&lt;p&gt;我的心法很簡單。AI 是模糊的，就用確定性的工具來穩住系統。基本招就是型別檢查、linter、formatter，再加上大量測試。&lt;/p&gt;
+&lt;h2 id="上半年在公司用-ai-agent-趕專案"&gt;上半年，在公司用 AI Agent 趕專案 &lt;a href="#%e4%b8%8a%e5%8d%8a%e5%b9%b4%e5%9c%a8%e5%85%ac%e5%8f%b8%e7%94%a8-ai-agent-%e8%b6%95%e5%b0%88%e6%a1%88" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;那時在前公司接到一個時程很短的專案。原本以為是 brownfield project，可以接著既有的程式碼做，結果變成 greenfield project，得從頭寫起。危機就是轉機，上半年剛好碰上 AI 寫程式的能力大爆發，GitHub 又大方送 token，我就試著用 AI Agent 開發。&lt;/p&gt;
+&lt;p&gt;當時很好奇，AI 到底讓我快了多少？剛好專案是從零開始，我就從 Git 抓自己每個月的程式碼行數，把結果放進當時在公司分享的簡報裡。&lt;/p&gt;
+&lt;p&gt;
+&lt;img
+src="https://sujingjhong.com/images/2026/ai-agent-monthly-code-output.webp"
+alt="前公司簡報中的每月程式碼行數，從 2025 年 11 月的 2.8k，到 2026 年 5 月的 54.4k、6 月的 50.3k。"
+loading="lazy"
+decoding="async"
+width="1280"
+height="720"
+class="full-width"
+/&gt;
+&lt;/p&gt;
+&lt;p&gt;一開始每月三千行左右，到了五月，已經接近五萬五千行。六月掉下來，是因為 GitHub 給的 token 縮水，只好省吃儉用。&lt;/p&gt;
+&lt;p&gt;算到當時，整個團隊加起來已經寫了二十幾萬行，測試覆蓋率有七成多。中間還碰過 ESLint 在 CI 上跑到壞掉，只好改用 oxlint，順手把 Prettier 也換成 oxfmt。還好有 AI，不然這個專案 QQ 的機率很高。&lt;/p&gt;
+&lt;h2 id="下半年換-codex-寫自己的-side-project"&gt;下半年，換 Codex 寫自己的 side project &lt;a href="#%e4%b8%8b%e5%8d%8a%e5%b9%b4%e6%8f%9b-codex-%e5%af%ab%e8%87%aa%e5%b7%b1%e7%9a%84-side-project" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;上半年算是在練習用 AI Agent 開發，下半年才真的看到產能大爆發。八月離職後，我開始認真寫手上的 side project，工具也換成了 ChatGPT Codex，用的方案從 20 美元一路升到 200 美元。&lt;/p&gt;
+&lt;p&gt;這次一樣是綠地專案，我也從 Git 抓了每個月的行數。這張圖把新增、刪除和淨增都列了出來。七、八月在做大重構，刪掉的比寫進去的還多。&lt;/p&gt;
+&lt;p&gt;
+&lt;img
+src="https://sujingjhong.com/images/2026/codex-side-project-code-output.webp"
+alt="Side project 的 Git 統計，七、八月重構時淨行數下降，九月淨增 13.46 萬行，十月淨增 36.07 萬行。"
+loading="lazy"
+decoding="async"
+width="1672"
+height="941"
+class="full-width"
+/&gt;
+&lt;/p&gt;
+&lt;p&gt;看新增的程式碼，九月寫了二十多萬行，十月將近五十萬行。光是十月這一個月，就寫了我過去半年、甚至一年的量。&lt;/p&gt;
+&lt;p&gt;本文整理自我在 Threads 分享的&lt;a href="https://www.threads.com/@ryssu0618/post/Df7Zy3iCsy1" target="_blank" &gt;公司專案開發紀錄&lt;/a&gt;
+和&lt;a href="https://www.threads.com/@ryssu0618/post/Df8tl6BiIC0" target="_blank" &gt;離職後的 side project 紀錄&lt;/a&gt;
+。&lt;/p&gt;</description><author>sujingjhong@gmail.com (Su Jing-Jhong)</author><guid>https://sujingjhong.com/posts/ai-agent-development-with-codex/</guid><pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate></item><item><title>如何選定新工作？</title><link>https://sujingjhong.com/posts/how-to-choice-a-new-job/</link><description>&lt;p&gt;最近另一半面試了很多，很幸運的，拿到一些 offer，開始煩惱下一分工作怎麼選，問我有什麼建議。&lt;/p&gt;
 &lt;p&gt;我覺得在選擇新工作就三個問題：&lt;/p&gt;
 &lt;h2 id="1-可不可以在工作中學習"&gt;1 可不可以在工作中學習？ &lt;a href="#1-%e5%8f%af%e4%b8%8d%e5%8f%af%e4%bb%a5%e5%9c%a8%e5%b7%a5%e4%bd%9c%e4%b8%ad%e5%ad%b8%e7%bf%92" class="hash g"&gt;#&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;以每日八小時工作時間來看，工作至少就占了每天的 1/3，如果可以在工作中學習，就可同步精進本職學能，何樂不為！這通常是工作本身賦有挑戰性、創意性高，解決工作上的問題就帶動本職學能提升，軟體工程師就是屬於此類型典型。&lt;/p&gt;
@@ -169,7 +252,7 @@ shutdown -r now
 &lt;p&gt;輸入完就可以點 &lt;code&gt;GO TO TEST EXAMPLE&lt;/code&gt;，會很興奮地看到下一頁：&lt;/p&gt;
 &lt;p&gt;
 &lt;img
-src="https://sujingjhong.com/images/2024/onlyoffice_page1.png"
+src="https://sujingjhong.com/images/2024/onlyoffice_page1.webp"
 alt=""
 loading="lazy"
 decoding="async"
@@ -181,7 +264,7 @@ class="full-width"
 &lt;p&gt;再來點選左上方的，就會：&lt;/p&gt;
 &lt;p&gt;
 &lt;img
-src="https://sujingjhong.com/images/2024/onlyoffice_page2.png"
+src="https://sujingjhong.com/images/2024/onlyoffice_page2.webp"
 alt=""
 loading="lazy"
 decoding="async"
@@ -700,7 +783,7 @@ loadScript("vega")
 &lt;p&gt;類似變成這樣：&lt;/p&gt;
 &lt;p&gt;
 &lt;img
-src="https://sujingjhong.com/images/2020/cutting_word_at_pagebreak.png"
+src="https://sujingjhong.com/images/2020/cutting_word_at_pagebreak.webp"
 alt="在換頁處被截斷"
 loading="lazy"
 decoding="async"
@@ -901,7 +984,7 @@ end
 &lt;p&gt;最後打開瀏覽器，輸入 &lt;code&gt;http://localhost:4001&lt;/code&gt;，就大功告成啦！&lt;/p&gt;
 &lt;p&gt;
 &lt;img
-src="https://sujingjhong.com/images/elixir101/elixir_plug_hello_world.png"
+src="https://sujingjhong.com/images/elixir101/elixir_plug_hello_world.webp"
 alt="hello world 網頁"
 loading="lazy"
 decoding="async"
@@ -1083,7 +1166,7 @@ done
 &lt;tr&gt;
 &lt;th&gt;
 &lt;img
-src="https://sujingjhong.com/images/2019/has-recently-posts.png"
+src="https://sujingjhong.com/images/2019/has-recently-posts.webp"
 alt="正常顯示圖片"
 loading="lazy"
 decoding="async"
@@ -1094,7 +1177,7 @@ class="full-width"
 &lt;/th&gt;
 &lt;th&gt;
 &lt;img
-src="https://sujingjhong.com/images/2019/does-not-has-recently-posts.png.png"
+src="https://sujingjhong.com/images/2019/does-not-has-recently-posts.png.webp"
 alt="不正常顯示圖片"
 loading="lazy"
 decoding="async"
@@ -1217,7 +1300,7 @@ export const ACTION_B = Symbol('ACTION_B');
 &lt;p&gt;但是很顯然的，在中文介面底下的並不支援，通常我們開起來會是長這個樣子：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/no-option-in-preference.jpg"
+src="https://sujingjhong.com/images/2019/6/no-option-in-preference.webp"
 alt="通常在設定裡沒有東西"
 loading="lazy"
 decoding="async"
@@ -1244,7 +1327,7 @@ class="full-width"
 &lt;p&gt;先開啟&lt;strong&gt;系統偏好設定&lt;/strong&gt;，這可在 &lt;code&gt;Dock&lt;/code&gt; 或者啟動台找到：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/find-system-preference.jpg"
+src="https://sujingjhong.com/images/2019/6/find-system-preference.webp"
 alt="先找到系統偏好設定"
 loading="lazy"
 decoding="async"
@@ -1256,7 +1339,7 @@ class="full-width"
 &lt;p&gt;點選&lt;strong&gt;語言與地區&lt;/strong&gt;：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/click-region-and-lang.jpg"
+src="https://sujingjhong.com/images/2019/6/click-region-and-lang.webp"
 alt="點選語言與地區"
 loading="lazy"
 decoding="async"
@@ -1268,7 +1351,7 @@ class="full-width"
 &lt;p&gt;點選**「+」**新增偏好的語言：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/click-plus-add-prefer-lang.jpg"
+src="https://sujingjhong.com/images/2019/6/click-plus-add-prefer-lang.webp"
 alt="點選新增偏好的語言"
 loading="lazy"
 decoding="async"
@@ -1280,7 +1363,7 @@ class="full-width"
 &lt;p&gt;選擇**「English」**後點選加入：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/click-english-then-add.jpg"
+src="https://sujingjhong.com/images/2019/6/click-english-then-add.webp"
 alt="選擇English後點選加入"
 loading="lazy"
 decoding="async"
@@ -1292,7 +1375,7 @@ class="full-width"
 &lt;p&gt;接著他會問你是不是要將「英文」作為主要語言，點選是「使用「英文」」：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/use-english-as-prime.jpg"
+src="https://sujingjhong.com/images/2019/6/use-english-as-prime.webp"
 alt="將英文作為主要語言"
 loading="lazy"
 decoding="async"
@@ -1304,7 +1387,7 @@ class="full-width"
 &lt;p&gt;離開時，他就會你要不要重啟電腦，當然不用立即重新開機，只是要重新開機才會生效。&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/ask-for-restart.jpg"
+src="https://sujingjhong.com/images/2019/6/ask-for-restart.webp"
 alt="是否要重新開機"
 loading="lazy"
 decoding="async"
@@ -1317,7 +1400,7 @@ class="full-width"
 &lt;p&gt;重新開啟後，再次開啟 &lt;code&gt;Word&lt;/code&gt;，他會告訴你編輯語言已經變更，可以直接點掉就好：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/default-editing-language-changed.jpg"
+src="https://sujingjhong.com/images/2019/6/default-editing-language-changed.webp"
 alt="提示編輯語言已變更"
 loading="lazy"
 decoding="async"
@@ -1329,7 +1412,7 @@ class="full-width"
 &lt;p&gt;接著點選右上角的 &lt;code&gt;Word&lt;/code&gt; -&amp;gt; &lt;code&gt;Preferences&lt;/code&gt;：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/click-on-word-preferences.jpg"
+src="https://sujingjhong.com/images/2019/6/click-on-word-preferences.webp"
 alt="點選右上角的Preferences"
 loading="lazy"
 decoding="async"
@@ -1341,7 +1424,7 @@ class="full-width"
 &lt;p&gt;就會看到在 &lt;code&gt;Word Preferences&lt;/code&gt; 裡面出現 &lt;code&gt;East Asian Languages&lt;/code&gt;：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/eal-in-preferences.jpg"
+src="https://sujingjhong.com/images/2019/6/eal-in-preferences.webp"
 alt="East Asian Languages 出現了"
 loading="lazy"
 decoding="async"
@@ -1353,7 +1436,7 @@ class="full-width"
 &lt;p&gt;點擊它後會跳出一個小視窗，點選 &lt;code&gt;Select a language&lt;/code&gt; 這行字下方的下拉選單：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/eal-options-window.jpg"
+src="https://sujingjhong.com/images/2019/6/eal-options-window.webp"
 alt="點選下拉選單"
 loading="lazy"
 decoding="async"
@@ -1365,7 +1448,7 @@ class="full-width"
 &lt;p&gt;在選單中選擇 &lt;code&gt;Japanese&lt;/code&gt;：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/select-japanese-option.jpg"
+src="https://sujingjhong.com/images/2019/6/select-japanese-option.webp"
 alt="選擇Japanese"
 loading="lazy"
 decoding="async"
@@ -1377,7 +1460,7 @@ class="full-width"
 &lt;p&gt;選完後，他會提示你需要重新啟動 &lt;code&gt;Word&lt;/code&gt; 來變更設定：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/hint-for-restart-word.jpg"
+src="https://sujingjhong.com/images/2019/6/hint-for-restart-word.webp"
 alt="提示重新啟動Word"
 loading="lazy"
 decoding="async"
@@ -1390,7 +1473,7 @@ class="full-width"
 &lt;p&gt;接著重新啟動 &lt;code&gt;Word&lt;/code&gt;，就可以像那些教學一樣打一些中文或日文漢字，來試試看標記功能：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/type-some-words.jpg"
+src="https://sujingjhong.com/images/2019/6/type-some-words.webp"
 alt="隨便打一些字"
 loading="lazy"
 decoding="async"
@@ -1402,7 +1485,7 @@ class="full-width"
 &lt;p&gt;把要標記的文字選起來，點選上方有一個 &lt;code&gt;abc A&lt;/code&gt; 的圖示，就是注音標示功能的圖示：&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/select-and-click-mark.jpg"
+src="https://sujingjhong.com/images/2019/6/select-and-click-mark.webp"
 alt="選起來後點注音標示"
 loading="lazy"
 decoding="async"
@@ -1414,7 +1497,7 @@ class="full-width"
 &lt;p&gt;出現了！他會提示要標記的文字，可以做一些調整，這裡就不做介紹了。沒問題就點選 「OK」&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/ruby-text-options.jpg"
+src="https://sujingjhong.com/images/2019/6/ruby-text-options.webp"
 alt="標記文字選項"
 loading="lazy"
 decoding="async"
@@ -1426,7 +1509,7 @@ class="full-width"
 &lt;p&gt;回到 &lt;code&gt;Word&lt;/code&gt; 編輯，會發現它就一如往常的標記上去啦。&lt;/p&gt;
 &lt;p&gt;[
 &lt;img
-src="https://sujingjhong.com/images/2019/6/ruby-text-result.jpg"
+src="https://sujingjhong.com/images/2019/6/ruby-text-result.webp"
 alt="標記文字結果"
 loading="lazy"
 decoding="async"
@@ -1688,7 +1771,7 @@ at HTMLScriptElement.onload ((index):45)&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;在本站上面這句程式碼的色彩應該會長這樣（如果主題色彩沒改的話）：&lt;/p&gt;
 &lt;p&gt;
 &lt;img
-src="https://sujingjhong.com/images/2019/6/hello_prismjs.png"
+src="https://sujingjhong.com/images/2019/6/hello_prismjs.webp"
 alt="hello, prism.js"
 loading="lazy"
 decoding="async"
@@ -1988,7 +2071,7 @@ Run &amp;quot;mix help&amp;quot; for more commands.
 &lt;p&gt;看到最後那句 &lt;code&gt;Run &amp;quot;mix help&amp;quot; for more commands.&lt;/code&gt; 就知道完成了，接著我們就可以用慣用的編輯器，將這個專案打開。打開後可以發現長這樣的資料夾結構：&lt;/p&gt;
 &lt;p&gt;
 &lt;img
-src="https://sujingjhong.com/images/2018/elixir_mix_hello_world.png"
+src="https://sujingjhong.com/images/2018/elixir_mix_hello_world.webp"
 alt="elixir_hello_world_project"
 loading="lazy"
 decoding="async"
@@ -3256,7 +3339,7 @@ console.log(`${num} =&amp;gt;`);
 &lt;p&gt;接著把它拉到其他列，讓程式協助我們自動完成：&lt;/p&gt;
 &lt;p&gt;
 &lt;img
-src="https://sujingjhong.com/images/2017/excel-tutorial-20170917-1.png"
+src="https://sujingjhong.com/images/2017/excel-tutorial-20170917-1.webp"
 alt="圖二"
 loading="lazy"
 decoding="async"
@@ -3299,7 +3382,7 @@ class="full-width"
 &lt;p&gt;讓我們再重新拉一次⋯⋯&lt;/p&gt;
 &lt;p&gt;
 &lt;img
-src="https://sujingjhong.com/images/2017/excel-tutorial-20170917-2.png"
+src="https://sujingjhong.com/images/2017/excel-tutorial-20170917-2.webp"
 alt="圖二"
 loading="lazy"
 decoding="async"
